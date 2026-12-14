@@ -1,0 +1,266 @@
+[
+ {
+  "id": 1,
+  "name": "Nike Revolution 7",
+  "category": "running shoes",
+  "price": 3999,
+  "rating": 4.1,
+  "in_stock": true
+ },
+ {
+  "id": 2,
+  "name": "Adidas Runfalcon 3.0",
+  "category": "running shoes",
+  "price": 3499,
+  "rating": 4.4,
+  "in_stock": false
+ },
+ {
+  "id": 3,
+  "name": "Puma Softride Pro",
+  "category": "running shoes",
+  "price": 2999,
+  "rating": 4.3,
+  "in_stock": true
+ },
+ {
+  "id": 4,
+  "name": "Asics Gel-Contend 8",
+  "category": "running shoes",
+  "price": 4999,
+  "rating": 3.9,
+  "in_stock": true
+ },
+ {
+  "id": 5,
+  "name": "Reebok Floatride Run",
+  "category": "running shoes",
+  "price": 5499,
+  "rating": 3.8,
+  "in_stock": true
+ },
+ {
+  "id": 6,
+  "name": "Skechers GoRun Lite",
+  "category": "running shoes",
+  "price": 4299,
+  "rating": 3.9,
+  "in_stock": false
+ },
+ {
+  "id": 7,
+  "name": "Campus Oxyfit",
+  "category": "running shoes",
+  "price": 1799,
+  "rating": 4.2,
+  "in_stock": true
+ },
+ {
+  "id": 8,
+  "name": "Sparx SM-780",
+  "category": "running shoes",
+  "price": 1299,
+  "rating": 3.9,
+  "in_stock": true
+ },
+ {
+  "id": 9,
+  "name": "boAt Rockerz 450",
+  "category": "headphones",
+  "price": 1499,
+  "rating": 4.4,
+  "in_stock": true
+ },
+ {
+  "id": 10,
+  "name": "Sony WH-CH520",
+  "category": "headphones",
+  "price": 4490,
+  "rating": 4.3,
+  "in_stock": true
+ },
+ {
+  "id": 11,
+  "name": "JBL Tune 510BT",
+  "category": "headphones",
+  "price": 2999,
+  "rating": 4.7,
+  "in_stock": false
+ },
+ {
+  "id": 12,
+  "name": "Noise Two Wireless",
+  "category": "headphones",
+  "price": 1799,
+  "rating": 4.6,
+  "in_stock": true
+ },
+ {
+  "id": 13,
+  "name": "realme Buds Wireless 3",
+  "category": "headphones",
+  "price": 1999,
+  "rating": 3.9,
+  "in_stock": true
+ },
+ {
+  "id": 14,
+  "name": "OnePlus Bullets Z2",
+  "category": "headphones",
+  "price": 1699,
+  "rating": 4.1,
+  "in_stock": true
+ },
+ {
+  "id": 15,
+  "name": "Noise ColorFit Pro 4",
+  "category": "smartwatches",
+  "price": 2499,
+  "rating": 4.0,
+  "in_stock": true
+ },
+ {
+  "id": 16,
+  "name": "boAt Wave Call 2",
+  "category": "smartwatches",
+  "price": 1799,
+  "rating": 4.4,
+  "in_stock": true
+ },
+ {
+  "id": 17,
+  "name": "Fire-Boltt Ninja Call",
+  "category": "smartwatches",
+  "price": 1299,
+  "rating": 4.3,
+  "in_stock": false
+ },
+ {
+  "id": 18,
+  "name": "Amazfit Bip 5",
+  "category": "smartwatches",
+  "price": 6999,
+  "rating": 3.9,
+  "in_stock": true
+ },
+ {
+  "id": 19,
+  "name": "Redmi Watch 5 Active",
+  "category": "smartwatches",
+  "price": 2999,
+  "rating": 4.4,
+  "in_stock": true
+ },
+ {
+  "id": 20,
+  "name": "Wildcraft Trek 35L",
+  "category": "backpacks",
+  "price": 2199,
+  "rating": 4.1,
+  "in_stock": true
+ },
+ {
+  "id": 21,
+  "name": "American Tourister Fizz",
+  "category": "backpacks",
+  "price": 1699,
+  "rating": 4.2,
+  "in_stock": true
+ },
+ {
+  "id": 22,
+  "name": "Skybags Brat 28L",
+  "category": "backpacks",
+  "price": 1299,
+  "rating": 4.5,
+  "in_stock": true
+ },
+ {
+  "id": 23,
+  "name": "Safari Pioneer 30L",
+  "category": "backpacks",
+  "price": 1499,
+  "rating": 4.0,
+  "in_stock": true
+ },
+ {
+  "id": 24,
+  "name": "Puma Phase Backpack",
+  "category": "backpacks",
+  "price": 999,
+  "rating": 4.3,
+  "in_stock": true
+ },
+ {
+  "id": 25,
+  "name": "Milton Thermosteel 1L",
+  "category": "water bottles",
+  "price": 899,
+  "rating": 4.5,
+  "in_stock": true
+ },
+ {
+  "id": 26,
+  "name": "Cello Puro Steel-X 900ml",
+  "category": "water bottles",
+  "price": 649,
+  "rating": 4.7,
+  "in_stock": true
+ },
+ {
+  "id": 27,
+  "name": "Borosil Hydra 750ml",
+  "category": "water bottles",
+  "price": 799,
+  "rating": 4.2,
+  "in_stock": true
+ },
+ {
+  "id": 28,
+  "name": "Tupperware Eco 1L",
+  "category": "water bottles",
+  "price": 449,
+  "rating": 3.9,
+  "in_stock": true
+ },
+ {
+  "id": 29,
+  "name": "HP 15s Ryzen 5",
+  "category": "laptops",
+  "price": 42990,
+  "rating": 3.8,
+  "in_stock": true
+ },
+ {
+  "id": 30,
+  "name": "Lenovo IdeaPad Slim 3",
+  "category": "laptops",
+  "price": 39990,
+  "rating": 4.5,
+  "in_stock": true
+ },
+ {
+  "id": 31,
+  "name": "ASUS Vivobook 15",
+  "category": "laptops",
+  "price": 44990,
+  "rating": 4.6,
+  "in_stock": true
+ },
+ {
+  "id": 32,
+  "name": "Acer Aspire Lite",
+  "category": "laptops",
+  "price": 32990,
+  "rating": 4.4,
+  "in_stock": true
+ },
+ {
+  "id": 33,
+  "name": "Dell Inspiron 3530",
+  "category": "laptops",
+  "price": 46990,
+  "rating": 4.3,
+  "in_stock": true
+ }
+]
